@@ -1,0 +1,6 @@
+groq
+Pillow
+pymupdf
+streamlit
+python-dotenv
+numpy
